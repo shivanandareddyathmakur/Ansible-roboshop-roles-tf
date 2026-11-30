@@ -1,6 +1,6 @@
-MONGODB_HOST: mongodb-{{ env }}.reddy25.shop
+MONGODB_HOST: mongodb-{{ env }}.reddy25.shop # mongodb-dev.reddy25.shop
 REDIS_HOST: redis-{{ env }}.reddy25.shop
-CATALOGUE_HOST: catalogue.backend-alb.backend-alb-{{ env }}.reddy25.shop
+CATALOGUE_HOST: catalogue.backend-alb-{{ env }}.reddy25.shop
 CART_HOST: cart.backend-alb-{{ env }}.reddy25.shop
 USER_HOST: user.backend-alb-{{ env }}.reddy25.shop
 RABBITMQ_HOST: rabbitmq-{{ env }}.reddy25.shop
